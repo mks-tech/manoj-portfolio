@@ -8,7 +8,8 @@ export const PROFILE = {
   intro:
     "I work at the intersection of finance operations and digital thinking — keeping Accounts Payable accurate, quality-controlled and on time, while finding smarter, leaner ways to get the work done.",
   linkedin: "https://www.linkedin.com/in/jobm/",
-  email: "", // add your email, e.g. "name@domain.com"
+  email: "manojdigital10@gmail.com",
+  phone: "+91 8617712689",
   resume: "/resume.pdf", // replace /public/resume.pdf with your resume
   photo: "", // add a photo path, e.g. "/profile.jpg" in /public
 };
