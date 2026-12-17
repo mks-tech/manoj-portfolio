@@ -1,4 +1,4 @@
-import { ArrowUpRight, Linkedin, Mail } from "lucide-react";
+import { ArrowUpRight, Linkedin, Mail, Phone } from "lucide-react";
 import { PROFILE } from "../../content";
 import { Logo, Reveal } from "./ui";
 
@@ -17,7 +17,7 @@ export const Contact = () => {
             Whether you’re a recruiter, a team lead or someone with an idea worth building — I’d be glad to connect and explore how I can contribute.
           </p>
         </Reveal>
-        <Reveal delay={0.15} className="mt-14 grid gap-4 md:grid-cols-3">
+        <Reveal delay={0.15} className="mt-14 grid gap-4 md:grid-cols-2">
           <a data-testid="contact-linkedin" href={PROFILE.linkedin} target="_blank" rel="noopener noreferrer" className="card group flex items-center justify-between p-6">
             <span className="flex items-center gap-4"><Linkedin size={20} className="text-accent" /><span><span className="block text-sm text-muted">LinkedIn</span><span className="block">in/jobm</span></span></span>
             <ArrowUpRight size={18} className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
@@ -26,7 +26,18 @@ export const Contact = () => {
             <Mail size={20} className="text-accent" />
             <span><span className="block text-sm text-muted">Email</span><span className="block">{PROFILE.email || "[email placeholder]"}</span></span>
           </div>
-          <a data-testid="contact-button" href={contactHref} target={PROFILE.email ? undefined : "_blank"} rel="noopener noreferrer" className="btn btn-primary justify-center !rounded-3xl !py-6 text-base">
+          <a data-testid="contact-button"
+            <a
+  href={`tel:${PROFILE.phone.replace(/\s/g, "")}`}
+  className="card flex items-center gap-4 p-6"
+>
+  <Phone size={20} className="text-accent" />
+  <span>
+    <span className="block text-sm text-muted">Mobile</span>
+    <span className="block">{PROFILE.phone}</span>
+  </span>
+</a>
+href={contactHref} target={PROFILE.email ? undefined : "_blank"} rel="noopener noreferrer" className="btn btn-primary justify-center !rounded-3xl !py-6 text-base">
             Get in touch<ArrowUpRight size={18} />
           </a>
         </Reveal>
