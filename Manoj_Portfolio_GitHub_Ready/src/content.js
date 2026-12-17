@@ -10,7 +10,7 @@ export const PROFILE = {
   linkedin: "https://www.linkedin.com/in/jobm/",
   email: "manojdigital10@gmail.com",
   phone: "+91 8617712689",
-  resume: "/resume.pdf", // replace /public/resume.pdf with your resume
+  resume: "/Resume.pdf", // replace /public/resume.pdf with your resume
   photo: "/profile.jpg",
 };
 
