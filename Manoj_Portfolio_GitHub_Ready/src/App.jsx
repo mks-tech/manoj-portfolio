@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+ import { useEffect } from "react";
 import Lenis from "lenis";
 import "@/App.css";
 import { Nav } from "./components/portfolio/Nav";
@@ -9,15 +9,24 @@ import { Achievements } from "./components/portfolio/Achievements";
 import { Skills } from "./components/portfolio/Skills";
 import { Projects } from "./components/portfolio/Projects";
 import { Contact, Footer } from "./components/portfolio/Contact";
+import { Chatbot } from "./components/portfolio/Chatbot";
 
 function App() {
   useEffect(() => {
     const lenis = new Lenis({ duration: 1.15, smoothWheel: true });
     window.__lenis = lenis;
     let raf;
-    const loop = (t) => { lenis.raf(t); raf = requestAnimationFrame(loop); };
+    const loop = (t) => {
+      lenis.raf(t);
+      raf = requestAnimationFrame(loop);
+    };
     raf = requestAnimationFrame(loop);
-    return () => { cancelAnimationFrame(raf); lenis.destroy(); window.__lenis = null; };
+
+    return () => {
+      cancelAnimationFrame(raf);
+      lenis.destroy();
+      window.__lenis = null;
+    };
   }, []);
 
   return (
@@ -34,6 +43,7 @@ function App() {
         <Contact />
       </main>
       <Footer />
+      <Chatbot />
     </div>
   );
 }
